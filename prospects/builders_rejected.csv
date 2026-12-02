@@ -1,0 +1,17 @@
+url,company,reason
+https://codewisp.ai/,CodeWisp,Community Referral Program already live on site footer
+https://usegrade.com/,Grade,Product is affiliate/referral program builder; referral programs already their core offer
+https://ashr.io/,Ashr,Sales-led (Book a demo primary CTA); enterprise ML agents not self-serve signup-first
+https://www.perfectly.so/,Perfectly,Sales-led recruiting (Schedule Demo / Request Access done-for-you); not self-serve product signup
+https://rev1.so/,REV1,Sales-led only (Request a Demo); no self-serve signup found
+https://alsona.com/,Alsona,Sales-led primary CTA (Let's Talk); no clear self-serve signup on homepage
+https://jinko.ai/,Jinko,Wrong product at URL (jinkō Modeling & Simulation); not the Dec 2026 PH travel-agent launch
+https://busybee.app/,Busybee,JS shell with empty visible HTML; could not verify signup or founder by hand
+https://www.retainiqplatform.com/,RetainIQ,JS shell (~65 chars visible); could not verify self-serve signup or founder
+https://fanakin.com/,Fanakin,No public founder named on site/about; contact only generic
+https://orcheri.com/,Orcheri,No public named founder found; only generic help/contact forms
+https://heypocket.com/,Pocket,Hardware device sales primary; early-access/order flow not a software invite-gate signup product
+https://corner.cool/,Corner.Cool,No clear self-serve account signup; street/creator surface only
+https://www.lovelee-app.com/,Lovelee,Consumer couples app store download; weak Agents-door coding-agent fit
+https://www.vitra.ai/,Vitra.ai,Enterprise Book a demo heavy; weaker builder/agent-door fit vs top 10
+https://www.scalekit.com/,Scalekit,Auth stack Firebase (not skill.md stacks); weaker invite-gate signal than top 10
