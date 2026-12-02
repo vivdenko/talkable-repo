@@ -9,9 +9,12 @@ App: Talkable Platform, https://apps.shopify.com/talkable-platform
 | 13:31 | Install from the App Store listing, approve data access | <1 | none | App installed, store connected |
 | 13:31 to 13:33 | Talkable builds the program automatically | ~2 | Screen promises "under a minute" | Program created in test mode |
 | 13:33 | Program ready in the AI Assistant chat | 0 | See below | AI Assistant session started |
-| next | Owner reviews, asks for changes, approves | you | | Approval |
-| next | Shopify steps: theme app embed (required), Thank you page block (optional) | you | Embed is a theme editor step outside Talkable | App embed enabled |
-| next | Owner confirms launch | you | | Launched (Live) |
+| 16:02 | Asked the AI Assistant: friend reward 15% off instead of $15 | <1 | It flagged that "first order" is not enforced: the advocate is rewarded for any friend who buys, new or existing | Assistant session, proposed change |
+| 16:03 | Approved the change in the chat (Approve / Decline card) | <1 | none: Talkable created the new Shopify discounts and deleted the old one by itself | Offer changed |
+| 16:03 | Approved the program in chat | <1 | none | approve_onboarding_setup |
+| 16:13 | Theme editor deep link from the assistant, app embed already switched on, clicked Save | ~1 of work (10 incl. our delay) | Deep link opens a new browser tab; a merchant must find Save | App embed confirmed by Shopify |
+| 16:14 | Assistant shows "Ready to launch" checklist | 0 | After launch the assistant can no longer change the offer, brand or sharing channels | Ready to launch |
+| pending | Owner confirms launch | | | Launched (Live) |
 
 ## What the program contains out of the box
 - 4 campaigns: landing page (/pages/share), floating widget, account dashboard (/pages/referral-dashboard), post-purchase (Thank you page), plus an Apple/Google Wallet pass.
@@ -30,3 +33,9 @@ App: Talkable Platform, https://apps.shopify.com/talkable-platform
 ## Listing facts
 - Launched November 4, 2026. 0 reviews. Category: Affiliate programs.
 - Two older Talkable listings still live: talkable-lite (free, 14 reviews, 2019) and talkable-referrals ($59/month, 4 reviews).
+
+## Second test session (16:02-16:14)
+- Hands-on work from change request to "Ready to launch": about 4 minutes, excluding our own 10-minute pause.
+- Install to ready-to-launch, counting only the product's own steps: about 8 minutes.
+- Friction 7: the assistant stops being able to edit the offer, brand or sharing once the program is live. Post-launch optimisation moves to the admin UI, which a self-serve merchant has never seen.
+- Friction 8: the "friend's first order" wording is not enforced by default; the assistant caught it and asked, which is good, but a merchant who skips the question rewards repeat customers too.
