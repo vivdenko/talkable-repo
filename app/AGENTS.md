@@ -19,6 +19,6 @@ follow `https://www.talkable.com/skill.md` again.
 
 - Block: `components/TalkableOffer.tsx`, on `/dashboard`, `/account`, `/welcome`
 - Signup check: `lib/auth.ts` (after `/sign-up/email`) + `lib/talkable.ts`
-- Site IDs: development sandbox-73083d7dc756, staging none, production none.
+- Site IDs: development invitenotes-development, staging none, production none.
 - Config: `TALKABLE_SITE_ID` and `TALKABLE_PRIVATE_API_KEY` in each environment. `.env.local` has the development
   values. Never print or commit a key.
