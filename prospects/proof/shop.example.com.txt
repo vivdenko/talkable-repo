@@ -1,4 +1,0 @@
-## ReferralCandy | referralcandy
-URL: https://shop.example.com
-DATE: 2026-12-02
-<html><script src="https://cdn.shopify.com/s/x.js"></script><script src="https://js.referralcandy.com/a.js"></script></html>
