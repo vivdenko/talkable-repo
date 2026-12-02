@@ -25,3 +25,5 @@ Format: time | who | step | evidence
 | 16:19 | Claude in Chrome, owner said yes in chat | Agents door launched from Talkable admin (Campaigns > InviteNotes > Launch). Status LIVE | LOG.md |
 | 16:20 | Cursor 2 | Fix pass: 7 contacts filled, generic evidence URLs replaced by storefront pages, S01/S05/S06 fixed, S03 swapped (Dose Labs -> ThighPro). 1 row left with a contact page only (Your Protocol) | logs/cursor-2-shopify.md, commit 1757c19 |
 | 16:24 | Claude (web search) | Independent spot check of 3 rows: In Good Taste co-founder and CEO Joe Welch confirmed; yisebeauty.com confirmed as Molly Sims' YSE Beauty; Remix confirmed as YC W26 with founder Sam Kaplan. 3 of 3 pass | logs/claude.md |
+| 16:30 | Claude | Wrote deliverables/part1-growth-plan.md, part2-messages.md, part2-how-i-did-it.md from the repo's findings, lists and logs | deliverables/ |
+| 16:33 | Claude | Self-check before red team: every number traced to a log or CSV; fixed 2 overstatements (builders with no referral program: 34 of 35, not 35; fix pass: 19 corrected + 1 replaced, not 20); trimmed one DM to under 50 words | deliverables/ |
