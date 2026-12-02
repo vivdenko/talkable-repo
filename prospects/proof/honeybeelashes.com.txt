@@ -1,0 +1,14 @@
+## Yotpo | yotpo
+URL: https://honeybeelashes.com/
+DATE: 2026-12-02
+function asyncLoad() { if (isLoaded) return; isLoaded = true; var urls = ["\/\/staticw2.yotpo.com\/wdYCgXfkhUPmohXc2wKIPpbyMWFtuQWhPh5KrJxu\/widget.js?shop=honeybee-lash-co.myshopify.com"];
+
+## Smile.io | smile.io
+URL: https://honeybeelashes.com/apps/loyalty/rewards
+DATE: 2026-12-02
+__tile smile-ways-to-earn__tile--icon" style="--smile-ways-to-earn-tile-icon: url('https://platform.smile.io/images/earning/order-online.svg')"> <h3 class="smile-ways-to-earn
+
+## Yotpo | yotpo
+URL: https://honeybeelashes.com/apps/loyalty/rewards
+DATE: 2026-12-02
+function asyncLoad() { if (isLoaded) return; isLoaded = true; var urls = ["\/\/staticw2.yotpo.com\/wdYCgXfkhUPmohXc2wKIPpbyMWFtuQWhPh5KrJxu\/widget.js?shop=honeybee-lash-co.myshopify.com"];

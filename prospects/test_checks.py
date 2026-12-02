@@ -19,6 +19,10 @@ BUILDER_HTML = ('<html><script src="/_next/static/a.js"></script><script>var s="
 def fake_fetch(url):
     if url.endswith("/products.json?limit=250"):
         return (200, url, PRODUCTS, "") if "shop" in url else (404, url, "", "")
+    if any(url.endswith(p) for p in (
+        "/apps/loyalty/rewards", "/pages/rewards", "/pages/referral", "/pages/affiliate"
+    )):
+        return 404, url, "", ""
     if "dead" in url:
         return ("", "", "", "ConnectionError: refused")
     if "shop" in url:
@@ -33,6 +37,8 @@ r = check_shopify.check({"url": "shop.example.com"})
 assert r["is_shopify"] == "yes" and "products.json" in r["shopify_signal"], r
 assert r["apps_detected"] == "ReferralCandy" and r["talkable_detected"] == "no", r
 assert r["last_product_update"] == "2026-11-20", r
+assert 'matched="referralcandy"' in r["proof"], r
+assert r["program_status"] == "active", r
 
 r = check_shopify.check({"url": "dead.example.com"})
 assert r["error"].startswith("ConnectionError") and r["is_shopify"] == "", r

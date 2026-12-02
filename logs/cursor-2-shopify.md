@@ -35,3 +35,34 @@ row: S17 contact unknown/homepage + generic Snowball reviews -> Kristen Uppal Li
 row: S18 evidence LinkedIn -> https://poppyhandcraftedpopcorn.com/; verified_by -> check_shopify.py + review
 row: S19 evidence about-us -> https://www.tropicaltallow.com/; verified_by -> check_shopify.py + review
 row: S20 evidence founder bio only -> https://emilyskinsoothers.com/ (storefront UpPromote); contact route kept founder bio; verified_by -> check_shopify.py + review
+
+## Red-team fixes (proof column + recheck)
+
+| 16:55 | pull + read | git pull; Read out/red-team-review.md | — | — | checklist: checker paths, proof, closed flag, 429 label, exact review URLs, Findlay/Breathe/IGT |
+| 16:50 | patch checker | edit prospects/check_shopify.py + test_checks.py | prospects/check_shopify.py | 2 workers / 2s delay | EXTRA_PATHS + footer refer/reward/affiliate; proof + program_status; proof snippets; 429 -> couldn't check (rate-limited) |
+| 16:51 | recheck | python3 prospects/check_shopify.py on shopify.csv + rejected-429 | prospects/shopify_rechecked.csv + prospects/proof/ | live apps found early; later rows 429 | Breathe Smile+refer $6/$6; Findlay affiliate closed Aug 5 2026; rejected 429 still rate-limited |
+
+row: S01 signal RC review named Elcella (no URL) + Yotpo note -> https://apps.shopify.com/reviews/2444201; current_alternative Yotpo -> Yotpo (loyalty/referral)
+row: S02 signal RC review named Liminal (no URL) -> https://apps.shopify.com/reviews/2433216; current_alternative ReferralCandy -> ReferralCandy (referral/affiliate)
+row: S03 signal UpPromote review Oct 2026 (no URL) -> https://apps.shopify.com/reviews/2399342; current_alternative UpPromote -> UpPromote (affiliate)
+row: S04 signal Smile review named Honeybee (no URL); Yotpo only -> https://apps.shopify.com/reviews/2446663; current_alternative Yotpo -> Yotpo (loyalty/referral); Smile.io (loyalty)
+row: S05 signal already had 2444562 -> kept https://apps.shopify.com/reviews/2444562; current_alternative Smile.io -> Smile.io (loyalty)
+row: S06 current_alternative none found -> Smile.io (loyalty); signal Smile review Nov 2026 -> https://apps.shopify.com/reviews/2444066
+row: S07 current_alternative UpPromote -> UpPromote (affiliate); Smile.io (loyalty); signal Smile Oct 2026 -> https://apps.shopify.com/reviews/2396663
+row: S08 current_alternative none found -> Smile.io (loyalty + refer-a-friend); evidence_url homepage -> https://breathenaturals.com/apps/loyalty/rewards; signal Smile 2026 -> https://apps.shopify.com/reviews/2381116; confirmed $6/$6 refer terms on rewards page
+row: S09 signal Smile UK (no URL) -> https://apps.shopify.com/reviews/1468272; current_alternative Smile.io; Yotpo -> Smile.io (loyalty); Yotpo (loyalty/referral)
+row: S10 signal Smile review name match (no URL) -> https://apps.shopify.com/reviews/2328743; current_alternative none found (storefront still none)
+row: S11 signal Social Snowball Oct 2026 (no URL) -> https://apps.shopify.com/reviews/2380997; current_alternative Social Snowball; UpPromote -> Social Snowball (affiliate/referral); UpPromote (affiliate)
+row: S12 evidence homepage -> https://www.findlayhats.com/pages/select-affiliate; current_alternative Social Snowball -> Social Snowball (affiliate closed Effective August 5 2026); Findlay Force Rewards (loyalty/referral active); signal -> https://apps.shopify.com/reviews/2351776; why_fit notes affiliate shutdown Aug 5 2026
+row: S13 signal Social Snowball Aug 2026 (no URL); reach_plan Impact/Snowball -> https://apps.shopify.com/reviews/2338688; current_alternative Social Snowball -> Social Snowball (affiliate/referral); removed unsourced "Impact"
+row: S14 signal Social Snowball Aug 2026 (no URL) -> https://apps.shopify.com/reviews/2311453; current_alternative Social Snowball -> Social Snowball (affiliate/referral)
+row: S15 signal Social Snowball Sep 2026 (no URL) -> https://apps.shopify.com/reviews/2379539; reach_plan About/CEO -> Email hello@ingoodtaste.com (public on homepage); confirmed public email hello@ingoodtaste.com (no partnerships@ found on site)
+row: S16 signal Social Snowball Jun 2026 (no URL) -> https://apps.shopify.com/reviews/2260522; current_alternative Yotpo; Social Snowball -> Yotpo (loyalty/referral); Social Snowball (affiliate/referral)
+row: S17 signal Social Snowball Jun 2026 (no URL) -> https://apps.shopify.com/reviews/2240886; current_alternative Social Snowball -> Social Snowball (affiliate/referral)
+row: S18 signal UpPromote Dec 2026 named Poppy (no URL) -> https://apps.shopify.com/reviews/2448370; current_alternative UpPromote -> UpPromote (affiliate)
+row: S19 signal UpPromote Nov 2026 (no URL); reach_plan 10k-order claim -> https://apps.shopify.com/reviews/2441867; removed unsourced "10k-order"; current_alternative UpPromote -> UpPromote (affiliate)
+row: S20 signal UpPromote Nov 2026 (no URL) -> https://apps.shopify.com/reviews/2440555; current_alternative UpPromote -> UpPromote (affiliate)
+row: rejected HTTP 429 rows reason "not live / rate-limited" -> "couldn't check (rate-limited)"
+row: no swap — all 20 still fit rubric; Findlay kept as closed-affiliate outreach fit; Shimmer kept as none-found with named Smile review
+
+program count after recheck: 19 of 20 stores running a referral, loyalty or affiliate program (S10 Shimmer Locks = none found on storefront).

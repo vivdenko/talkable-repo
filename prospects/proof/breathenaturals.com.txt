@@ -1,0 +1,5 @@
+## Smile.io | smile.io / sweettooth / #smile- / platform.smile
+URL: https://breathenaturals.com/apps/loyalty/rewards
+DATE: 2026-12-02
+<script src="https://js.smile.io/v1/smile-shopify.js?shop=breathe-nat.myshopify.com"></script>
+<p class="smile-referrals__description">Share a $6 off discount link with your friends & family, and earn $6 for every purchase they make!</p>
