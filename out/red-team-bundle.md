@@ -1,25 +1,6 @@
-# The brief (from Talkable)
+# Snapshot sent to the red-team chat at 16:36 Kyiv
 
-Test assignment: Growth Marketer at Talkable. This assignment shows how you would grow one of our products and how you work with AI agents. Using AI agents is required. Most candidates need about 3 to 4 hours.
-
-The product: For 16 years Talkable has run referral programs for enterprise e-commerce brands such as American Eagle, Puma and J.Crew. Our new self-serve version is free to start and has two integrations:
-- agents.talkable.com: the user pastes one prompt into their coding agent, and the agent sets up the referral program in their product.
-- shopify.talkable.com: Shopify merchants install the app from the Shopify App Store.
-Treat it as one product. There is no paid budget.
-
-Part 1. Growth plan (one page). How would you get the first teams running a live referral program in the next 90 days? Set your own target and include:
-- Who you would target first, and what they use today instead.
-- Up to 3 channels, and why.
-- What you would measure and how, including the setup step that happens inside the user's coding agent or Shopify admin.
-- Your first experiment, and how you would know whether it works.
-
-Part 2. Show what your agents can do
-1. Find 30 companies that fit the product: name, link, which integration, why, and how you would reach them.
-2. Write first messages to 5 of them, ready to send (please don't send them).
-3. Briefly show how you did it: tools, prompts, and how you checked the output.
-
-
----
+Superseded: these are the drafts the red team reviewed, kept as evidence. Two openers below were false and were fixed at 17:43; the final versions are in `deliverables/`. The brief itself is summarised in `context.md`.
 
 # Part 1. First teams live in 90 days
 

@@ -30,14 +30,15 @@ Shopify door (shopify.talkable.com, App Store listing `talkable-platform`):
 - Live requires: owner approves, theme app embed turned on (required), Thank you block (optional), owner confirms launch.
 - Two older Talkable listings are still live: `talkable-lite` (free, 14 reviews, 2019) and `talkable-referrals` ($59/month, 4 reviews).
 
-Proof to use in messages: 16 years of referral programs, enterprise brands (American Eagle, Puma, J.Crew), YC-backed.
+Proof to use in messages: 16 years of referral programs, enterprise brands (American Eagle, Puma, J.Crew), as stated in Talkable's brief.
 
 ## Goal and definitions
+(Starting defaults. Final values are in `deliverables/part1-growth-plan.md`: Live = launched + first real share or invite; target 25 by day 90, 6 by day 30.)
 - Live = launch approved + at least 1 real invite or referral.
 - Default target: 25 teams live by day 90, 8 by day 30.
 
-## Who first (default; may flip after the hands-on test)
-1. Shopify brands with repeat purchases, roughly $1-20M revenue, paying for a referral app or running none.
+## Who first (starting hypothesis; tested and narrowed in the final plan)
+1. Shopify brands with repeat purchases, running a referral app or none (the revenue band was an unverified assumption and was dropped).
 2. Builder teams with a signup flow and a waitlist or invite gate, shipping with coding agents.
 List split: 20 Shopify + 10 builders.
 

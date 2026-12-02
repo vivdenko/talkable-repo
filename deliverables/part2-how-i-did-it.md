@@ -30,7 +30,7 @@ Excerpt from the Cursor 2 prompt (`prompts/02-cursor-2-shopify.md`):
 2. **Check by script.** `check_shopify.py` confirms the site is live, proves Shopify via `/products.json`, finds the last product update, and detects referral, loyalty and affiliate apps. `check_site.py` looks for waitlist or invite wording, the auth stack and referral tools, and flags empty JS shells.
 3. **Reject by rubric.** A reason is logged for every company.
 4. **Review.** I reviewed the rows, ran a fix pass, and spot-checked against a different source.
-5. **Red team.** A fresh Claude chat graded the full submission against the brief (`prompts/06-claude-red-team.md`).
+5. **Red team.** A fresh Claude chat graded the full submission against the brief (`prompts/04-claude-red-team.md`).
 6. **Fix and recheck.** The output is `prospects/shopify_rechecked.csv`, plus the saved proof in `prospects/proof/`.
 
 ## Checks, in numbers (`out/check-stats.md`)
@@ -73,4 +73,4 @@ Excerpt from the Cursor 2 prompt (`prompts/02-cursor-2-shopify.md`):
   - Ran on a test app with Talkable's skill.md.
   - Had a working invite on localhost in 4 minutes.
   - The claim then "moved" into my existing Talkable account and the agent lost its key, so I launched it from the Talkable admin at 16:19.
-- **Logs:** 18 friction points are in `out/findings-shopify.md` and `out/findings-agents.md`.
+- **Logs:** 16 friction points in Talkable's two flows (8 per door), with timings, are in `out/findings-shopify.md` and `out/findings-agents.md`.

@@ -15,18 +15,18 @@ Kyiv time, 2026-12-02. Product: InviteNotes in `app/`.
 
 Active work on Talkable setup itself was ~4 minutes to preview, then ~3 minutes from claim email to `moved` once the owner acted.
 
-## Where a non-technical founder can get stuck
+## Where a non-technical founder can get stuck in Talkable's flow
 
-1. **Wrong folder / missing `prompts/`** — Cursor opened on a copy without prompts; the real task lives in `talkable-repo`. Easy to start in the wrong tree.
-2. **Permission prompts** — sandbox create, credential files under `~/.config/talkable/`, and `git push` each need explicit approval. Auto-review can stop mid-flow.
-3. **Auth DB migrate** — fresh SQLite needs `npx auth migrate --yes` or signup 500s with “schema mismatch”.
-4. **Dev server must restart** after `.env.local` Talkable keys, or the invite block stays hidden with no obvious UI error.
-5. **Preview needs `?tkbl_campaign_id=…`** until launch; without it the block looks “broken”.
-6. **Invite code hard to copy for agents** — block is cross-origin iframe; a11y tools don’t see the code (header `x-talkable-offer-code` works for automation).
-7. **Claim email must be exact** — typo gives the program to someone else; placeholder `<your email>` is easy to leave unreplaced.
-8. **`moved` claim outcome** — if the email already has a Talkable login, keys on disk go stale; founder must copy a new private API key from Talkable “API integration” into `.env.local`, then launch in Talkable admin (agent cannot finish launch).
-9. **Open signup** — anyone can still register until the product closes signup; founder must decide before treating the program as invite-only.
-10. **No share/og image** — brief had no `og:image`; link previews ship empty unless fixed later.
+1. **Permission prompts** — sandbox create, credential files under `~/.config/talkable/`, and `git push` each need explicit approval. Auto-review can stop mid-flow.
+2. **Dev server must restart** after the agent writes Talkable keys to `.env.local`, or the invite block stays hidden with no visible error.
+3. **Preview needs `?tkbl_campaign_id=…`** until launch; without it the block looks “broken”.
+4. **Invite code hard to copy for agents** — block is cross-origin iframe; a11y tools don’t see the code (header `x-talkable-offer-code` works for automation).
+5. **Claim email must be exact** — a typo hands the program to someone else, and nothing asks to confirm it.
+6. **`moved` claim outcome** — if the email already has a Talkable login, keys on disk go stale; founder must copy a new private API key from Talkable “API integration” into `.env.local`, then launch in Talkable admin (agent cannot finish launch).
+7. **Open signup** — anyone can still register until the product closes signup; founder must decide before treating the program as invite-only.
+8. **No share image** — the campaign brief had no `og:image`, so shared invite links preview empty unless someone adds one.
+
+Not Talkable's flow (our own test setup, listed for completeness): Cursor first opened a folder without the prompts, and the fresh SQLite database needed `npx auth migrate --yes` before signup worked.
 
 ## What Talkable can see on its servers vs not
 
@@ -50,5 +50,5 @@ Active work on Talkable setup itself was ~4 minutes to preview, then ~3 minutes 
 ## Current state
 
 - Site ID: `invitenotes-development`
-- Campaign: InviteNotes (development), was Test at claim time; launch pending owner in Talkable
-- Local: `TALKABLE_SITE_ID` updated; `TALKABLE_PRIVATE_API_KEY` still the pre-claim key and **must be replaced** by the owner
+- Campaign: InviteNotes (development), Test at claim time; launched by the owner from the Talkable admin at 16:19 (Live)
+- Local: `TALKABLE_SITE_ID` updated; `TALKABLE_PRIVATE_API_KEY` is still the pre-claim sandbox key, which stopped working after the move (friction 6)

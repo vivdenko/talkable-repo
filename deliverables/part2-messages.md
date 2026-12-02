@@ -31,8 +31,7 @@ Subject: Your advent calendar buyers
 >
 > Worth a look before the calendars run out?
 >
-> Vlad
-> Talkable
+> Vlad, Talkable
 
 Sources:
 

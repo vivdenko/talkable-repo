@@ -4,14 +4,14 @@
 
 How 25 adds up (assumed rates, replaced with real ones in week 3): 500 accounts contacted in weeks 2–6 × 8% positive replies × 70% start × 60% go live = 17, plus 8 inbound. Day 30: 150 accounts contacted by day 16 → 5 live, plus 1 inbound.
 
-## Who first
+## Who first, and what they use today
 
-1. **Shopify brands with repeat purchases** come first. My Shopify test reached ready-to-launch in about 8 minutes with no blocker, while the agent test stalled at the claim step. 19 of my 20 checked stores already run a program: 12 have customer referral (Social Snowball, Yotpo, Smile.io, ReferralCandy) and 7 have affiliate or loyalty only. Pitch to the 7: add refer-a-friend beside their app. Pitch to the 12: the same job, free, from [the platform behind Puma and American Eagle](https://linkedin.com/company/talkable).
-2. **Gated product teams in the coding-agent ecosystem.** All 10 on my list have a waitlist or invite gate. None of the 35 builder sites I checked loads a referral or waitlist tool. Pitch: turn the waitlist into invites with one prompt.
+1. **Shopify brands with repeat purchases** come first. My Shopify test was ready to launch in about 8 minutes; the agent test stalled at the claim step. 19 of my 20 checked stores already run a program: 12 have customer referral (Social Snowball, Yotpo, Smile.io, ReferralCandy) and 7 have affiliate or loyalty only. Pitch to the 7: add refer-a-friend beside their app. Pitch to the 12: the same job, free, from [the platform behind Puma and American Eagle](https://linkedin.com/company/talkable).
+2. **Gated product teams in the coding-agent ecosystem.** Today: a waitlist or invite gate, with no referral tool behind it (none of the 35 builder sites I checked loads one). Pitch: turn the waitlist into invites with one prompt.
 
 ## Three channels
 
-1. **Founder-led outbound.** 100 accounts a week in weeks 2–6, on lists that agents build and check (Part 2 is batch one). Each message opens with a fact from the account's own site. Route: public email, else a LinkedIn note (200 characters max) or X. Only 1 of my 30 had a public email, so week one adds an email-finding step. Why: finite targets, zero cost, feeds the experiment.
+1. **Founder-led outbound.** 100 accounts a week in weeks 2–6, on lists agents build and check (Part 2 is batch one). Each message opens with a fact from the account's own site. Route: public email, else a LinkedIn note (200 characters max) or X. Only 1 of my 30 had a public email, so week one adds an email-finding step. Why: finite targets, zero cost, feeds the experiment.
 2. **Shopify App Store.** [The listing](https://apps.shopify.com/talkable-platform) has 0 reviews and sits under "Affiliate programs", next to an older [$59/month Talkable app](https://apps.shopify.com/talkable-referrals). Move it to [Loyalty and rewards](https://apps.shopify.com/categories/marketing-and-conversion-customer-loyalty-loyalty-and-rewards), retire the old listings, and ask the first 10 live merchants for reviews. Why: it's where merchants install.
 3. **Be the skill agents load.** [The referral-program skill](https://skills.sh/coreyhaines31/marketingskills/referral-program) has 52.3K installs and never mentions Talkable. Send it a pull request, list skill.md in skill directories, and post the one-prompt setup with timings. Why: agents recommend what their skill lists.
 

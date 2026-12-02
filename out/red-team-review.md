@@ -1,5 +1,7 @@
 # Red-team review (fresh Claude chat with web search, no history), 16:38 Kyiv
 
+Status: all ranked fixes below were applied between 16:46 and 17:43 (see `LOG.md`). The review is kept unedited as evidence of how the output was checked.
+
 Overall: I'd move this candidate forward. The measurement section and the hands-on product tests are better than most submissions. The parts I can click don't hold up yet, though. Two of the five "ready to send" openers say something false, and the Shopify evidence links don't show the apps they claim. The brief is testing exactly this skill ("how you checked the output"), so these problems cost more than their size suggests.
 
 1. Brief items
