@@ -5,12 +5,18 @@
 | Shopify | 20 | 26 |
 | Builders | 10 | 16 |
 
+| Shopify program today | Stores |
+| --- | --- |
+| has customer referral | 12 |
+| affiliate or loyalty only | 7 |
+| none found | 1 |
+
 Duplicates removed when merging: 0
 Final list: 30 companies
 
 | Rejection reason | Count |
 | --- | --- |
-| Shopify: not live / rate-limited (HTTP 429; Shopify unproven) | 12 |
+| Shopify: couldn't check (rate-limited) (HTTP 429; Shopify unproven) | 12 |
 | Shopify: not live (connection error on check) | 2 |
 | Shopify: not on Shopify (no products.json / CDN signal) | 2 |
 | Shopify: not on Shopify (live but no Shopify signal) | 2 |

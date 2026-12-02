@@ -1,38 +1,40 @@
 # Part 1. First teams live in 90 days
 
-**Target: 25 teams live by day 90, 8 by day 30.** Live = launch approved + at least one real invite or referral.
-Assumed funnel: 500 accounts contacted × 8% positive replies = 40 → 70% start setup = 28 → 60% go live = 17, plus 8 inbound from the App Store and agent channels.
-I ran both setups today: the Shopify app built a full program in 2 minutes and was live after about 8 minutes of steps; my coding agent had a working invite on localhost in 4 minutes.
+**Target: 25 teams live by day 90, 6 by day 30.** Live = launched + first real share or invite.
 
-## Who first, and what they use today
-1. **Shopify brands with repeat purchases ($1–20M) that pay for a referral or affiliate app.** 17 of my 20 verified stores run one: Social Snowball (7), UpPromote (6), Yotpo (4), Smile.io (2), ReferralCandy (1). Pitch: the same result, free, live in one sitting, from the team behind American Eagle's and Puma's programs.
-2. **Product teams that ship with coding agents and gate signup** (waitlist, request access, invite-only). 34 of the 35 I checked have no referral program and none uses a referral tool: they invite by hand or have their agent hand-roll codes. Pitch: one prompt; Talkable handles codes, limits and fraud.
+How 25 adds up (assumed rates, replaced with real ones in week 3): 500 accounts contacted in weeks 2–6 × 8% positive replies × 70% start × 60% go live = 17, plus 8 inbound. Day 30: 150 accounts contacted by day 16 → 5 live, plus 1 inbound.
 
-Shopify first: demand and spend already exist, and in my test it reached live inside Talkable's assistant. The agent flow stalled at the claim step (below).
+## Who first
+
+1. **Shopify brands with repeat purchases** come first. My Shopify test reached ready-to-launch in about 8 minutes with no blocker, while the agent test stalled at the claim step. 19 of my 20 checked stores already run a program: 12 have customer referral (Social Snowball, Yotpo, Smile.io, ReferralCandy) and 7 have affiliate or loyalty only. Pitch to the 7: add refer-a-friend beside their app. Pitch to the 12: the same job, free, from [the platform behind Puma and American Eagle](https://linkedin.com/company/talkable).
+2. **Gated product teams in the coding-agent ecosystem.** All 10 on my list have a waitlist or invite gate. None of the 35 builder sites I checked loads a referral or waitlist tool. Pitch: turn the waitlist into invites with one prompt.
 
 ## Three channels
-1. **Founder-led outbound to a list agents rebuild weekly** (Part 2 is batch one): 50 accounts a week, each message opening with a fact from their own store or launch. Why: finite, nameable targets; zero cost; fast learning.
-2. **Shopify App Store.** The listing (live since November 4, 2026) has 0 reviews and sits under "Affiliate programs", while two older Talkable listings still show (one at $59 a month). Move it to Referrals, retire the old listings, ask the first 10 live merchants for reviews. Why: merchants search there with intent.
-3. **Be the skill agents load.** The most-installed referral skill for coding agents (52.3K installs) names 10 tools, not Talkable. Publish Talkable's skill in skill directories, propose it for that skill, and post the one-prompt setup with real timings. Why: builders ask their agent, and the agent picks the tool.
+
+1. **Founder-led outbound.** 100 accounts a week in weeks 2–6, on lists that agents build and check (Part 2 is batch one). Each message opens with a fact from the account's own site. Route: public email, else a LinkedIn note (200 characters max) or X. Only 1 of my 30 had a public email, so week one adds an email-finding step. Why: finite targets, zero cost, feeds the experiment.
+2. **Shopify App Store.** [The listing](https://apps.shopify.com/talkable-platform) has 0 reviews and sits under "Affiliate programs", next to an older [$59/month Talkable app](https://apps.shopify.com/talkable-referrals). Move it to [Loyalty and rewards](https://apps.shopify.com/categories/marketing-and-conversion-customer-loyalty-loyalty-and-rewards), retire the old listings, and ask the first 10 live merchants for reviews. Why: it's where merchants install.
+3. **Be the skill agents load.** [The referral-program skill](https://skills.sh/coreyhaines31/marketingskills/referral-program) has 52.3K installs and never mentions Talkable. Send it a pull request, list skill.md in skill directories, and post the one-prompt setup with timings. Why: agents recommend what their skill lists.
 
 ## How we measure
-North star: teams live per week, by door and channel.
 
-| Stage | Agents door (inside the coding agent) | Shopify door (inside Shopify admin) |
+North star: teams live per week, by door and channel. Weekly: % of started teams live in 14 days.
+
+| Stage | Agents door (coding agent) | Shopify door (Shopify admin) |
 | --- | --- | --- |
-| Reached | skill.md fetched with `?src=<channel>` | Listing visit from a UTM link |
-| Started | Sandbox created; agent named in `X-Talkable-Client` | App installed, store connected |
-| Built | AI campaign built; test invite redeemed `ok` | Program built in test mode |
-| Committed | Claim sent → claimed or moved | Program approved, app embed on |
-| Live | Launched + first real redemption | Launched + first real share |
-| Value | 10 redemptions | First referred order |
+| Reached | skill.md fetch with `?src=` tag | Listing visit with UTM tag |
+| Started | Sandbox (+ agent name) | App installed |
+| Built | Test invite ok, claim sent | Program approved, embed on |
+| Live | Launched + first real invite | Launched + first real share |
+| Value | First invite redeemed | First referred order |
 
-Two gaps from my own test, fixed in week one:
-- **The source is lost:** everyone pastes the same prompt. Give each channel its own prompt URL (`skill.md?src=...`) and pass it into sandbox creation.
-- **"Moved" claims stall:** if the owner already has a Talkable login, the program moves accounts and the agent loses its key, so it cannot launch. Track claim outcome against launch rate; let the skill re-authenticate after a move.
+Week-one fixes from my test:
 
-Weekly report: share of started teams live within 14 days.
+- **The source is lost:** everyone pastes one prompt, so pass `?src=` into sandbox creation.
+- **"Moved" claims stall:** an existing Talkable login drops the agent's key; let it sign in again.
 
-## First experiment
-**Concierge vs self-serve** on the first 60 outbound accounts (one segment, same opener, 30 per arm). Arm A gets the link or prompt; arm B gets an offer to set it up together in 15 minutes.
-Metric: share live within 14 days. **Pass:** B at least 2× A and 4+ live → the call becomes the default ask. **Stop:** B no better than A, or fewer than 2 live → keep self-serve and fix the flow.
+## First experiment: link or call, assigned at the reply
+
+Same first message to everyone. Positive replies alternate within each door: A gets the install link or prompt, B gets a 15-minute setup together. That's ~20 replies per arm by week 6 (~8 live in A at assumed rates). Metric: % live within 14 days of the reply, read in week 8.
+
+- **Pass:** B ≥ A + 5 → offer the call to every reply (about 5 hours of calls for 5+ extra teams).
+- **Stop:** B ≤ A + 1 → stay link-first; fix where A stalls. In between: 20 more replies per arm.

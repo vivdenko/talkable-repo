@@ -1,53 +1,94 @@
 # Part 2.2. First messages (drafts, not sent)
 
-Picked from the top-scored rows: 2 Shopify stores switching from a paid app, 1 Shopify store with no referral app, 2 builder teams.
-Each opens with a fact the recipient can check; the source is linked under each message.
-Arms match the first experiment: A = link or prompt, B = offer to set it up together.
+I picked three Shopify stores and two gated builder teams. Two of the stores already run refer-a-friend, which is the biggest group on my list. The third is in its seasonal peak.
+
+Each message opens with a fact the recipient can check, and the source is listed under each message. All five end with the same ask, because the experiment assigns link or call at the reply, not at send (replies below). LinkedIn notes are 200 characters or fewer.
 
 ---
 
-**1. Findlay Hats** · Jimmy Hickey, founder · LinkedIn · Arm A
+**1. Findlay Hats** · Jimmy Hickey, founder · LinkedIn note (182 characters)
 
-> Hi Jimmy, I noticed Findlay Hats runs Social Snowball on its store. Talkable, the referral platform behind American Eagle and Puma, now has a free Shopify app. On my test store it built and launched a full referral program in about 8 minutes. Worth a look? apps.shopify.com/talkable-platform
+> Hi Jimmy, saw Findlay closed affiliates on Aug 5 but kept Bring A Friend. Talkable runs referral for Puma and American Eagle; our free Shopify app took 8 min to set up. Worth a look?
 
-Fact source: Social Snowball script on https://www.findlayhats.com/ (found by check_shopify.py)
+Sources:
+
+- Affiliate shutdown notice: https://www.findlayhats.com/pages/select-affiliate
+- "Bring A Friend To The Force" in Findlay Force Rewards: https://www.findlayhats.com/pages/rewards
+- Talkable's clients: https://linkedin.com/company/talkable
+- Saved copy: `prospects/proof/findlayhats.com.txt`
 
 ---
 
-**2. In Good Taste** · Joe Welch, co-founder and CEO · Email · Arm B
+**2. In Good Taste** · Joe Welch, co-founder and CEO · Email to hello@ingoodtaste.com (public on the homepage)
 
-Subject: Referrals for your wine flights
+Subject: Your advent calendar buyers
 
 > Hi Joe,
 >
-> I saw In Good Taste runs Social Snowball for affiliates. Talkable, the referral platform behind American Eagle and Puma, now has a free Shopify app that turns existing customers into referrers. On my test store it built the program, created the Shopify discount codes and went live in about 8 minutes.
+> Everyone who bought your Wine Advent Calendar is opening a 187ml mini every night this month. That's 24 nights of something to tell friends about.
 >
-> Open to 15 minutes this week to set it up on your store together?
+> Talkable runs referral programs for brands like Puma and American Eagle, and now has a free Shopify app. On my test store it set up a full refer-a-friend program in about 8 minutes, with Shopify discount codes, a share page and a share step on the order Thank-you page.
 >
-> Vlad, Talkable
+> Worth a look before the calendars run out?
+>
+> Vlad
+> Talkable
 
-Fact source: Social Snowball script on https://ingoodtaste.com/ (check_shopify.py); Joe Welch named co-founder and CEO on https://ingoodtaste.com/pages/about
+Sources:
 
----
-
-**3. Breathe Naturals** · Nigel Sadek, founder · Site contact form · Arm A
-
-> Hi Nigel, deodorant is a re-buy product, and I couldn't find a referral program on Breathe Naturals today. Talkable, the referral platform behind American Eagle and Puma, now has a free Shopify app. On a test store it built a share page, a widget and a customer dashboard, then went live in about 8 minutes. Install link: apps.shopify.com/talkable-platform
-
-Fact source: no referral or loyalty app found on https://breathenaturals.com/ (check_shopify.py); founder named on https://breathenaturals.com/pages/about-breathe-naturals-deodorant
-
----
-
-**4. Remix** · Sam Kaplan, founder · LinkedIn · Arm B
-
-> Hi Sam, Remix signup is invite-only right now. Talkable can run those invites: one prompt in Claude Code or Cursor adds the invite block and signup check. My agent had it working in 4 minutes; Talkable handles codes and fraud. 15 minutes this week to wire it into Remix together?
-
-Fact source: "invite-only" on https://remix.is/ (check_site.py); YC W26, founder Sam Kaplan on https://www.ycombinator.com/companies/remix-3
+- Advent calendar with 187ml bottles: https://ingoodtaste.com/collections/wine-advent-calendar
+- Joe Welch, co-founder and CEO: https://ingoodtaste.com/pages/about
+- Talkable's clients: https://linkedin.com/company/talkable
 
 ---
 
-**5. Skiss** · Tyronne "TJ" M., founder · LinkedIn · Arm A
+**3. Breathe Naturals** · Nigel Sadek, founder · Instagram DM to @nigel.sadek (there's no public email; the site's contact form is the fallback)
 
-> Hi TJ, I read your Indie Hackers post on building Skiss in six weeks. The same agent can handle growth: paste "Add a Talkable invite program to this product. Follow https://www.talkable.com/skill.md" into Claude Code and it adds invites to your signed-in pages, free to start. My agent reached a working test invite in 4 minutes. Want to try it on Skiss?
+> Hi Nigel, saw Breathe's $6/$6 refer-a-friend on your Smile rewards page. Talkable's free Shopify app runs the same offer and adds a share step right after checkout, plus a wallet pass. It was ready on my test store in 8 minutes. Worth comparing?
 
-Fact source: https://www.indiehackers.com/post/i-built-a-design-library-for-websites-in-six-weeks-heres-launch-week-tzCGRfXvXJo09CH8wOFo
+Sources:
+
+- Refer-a-friend terms: https://breathenaturals.com/apps/loyalty/rewards (saved copy: `prospects/proof/breathenaturals.com.txt`)
+- Founder's Instagram handle: https://justthenews.com/podcasts/furthermore-amanda-head/ditch-toxic-corporations-whore-bed-big-govt-choose-breathe
+- Thank-you step and wallet pass: my install, `out/findings-shopify.md`
+
+---
+
+**4. Remix** · Sam Kaplan, founder and CEO · LinkedIn note (198 characters)
+
+> Hi Sam, saw Remix is invite-only for now. Talkable can run those invites from one prompt in your coding agent: codes, limits, fraud checks. My agent had a test invite working in 4 min. Worth a look?
+
+Sources:
+
+- "Invite-only for now": https://remix.is/
+- YC W26 and founder: https://www.ycombinator.com/companies/remix-3
+- 4-minute timing: `out/findings-agents.md`
+
+---
+
+**5. Artifact** · Garren DiPasquale, founder · LinkedIn note (197 characters)
+
+> Hi Garren, saw Artifact is behind Request Beta Access. Talkable can turn that queue into invites from one prompt in Claude Code or Cursor. My agent had a test invite working in 4 min. Worth a look?
+
+Sources:
+
+- "Request Beta Access", with Claude Code, Cursor and Codex named: https://www.artifactstudio.ai/
+- Founders: https://www.artifactstudio.ai/about
+
+---
+
+## After a positive reply (the experiment)
+
+Arms alternate by reply order within each door (A, B, A, B…). Log the reply date, arm and live date in the outbound sheet.
+
+**Arm A: link or prompt**
+
+> Shopify: Here's the install link. It builds the program for you, and I'm around if any step stalls: https://apps.shopify.com/talkable-platform?utm_source=outbound&utm_medium=CHANNEL&utm_campaign=exp1&utm_content=a
+>
+> Builders: Paste this into Claude Code or Cursor: `Add a Talkable invite program to this product. Follow https://www.talkable.com/skill.md?src=outbound-exp1-a`
+
+**Arm B: set it up together**
+
+> Want to set it up together? It takes 15 minutes on a call: you share your screen, and we finish with it ready to launch. Which two times work for you this week?
+
+On the call, use the same links with `utm_content=b` and `src=outbound-exp1-b`. Replace CHANNEL with email, linkedin or instagram. Until Talkable passes `src` into sandbox creation (week-one fix), the tag shows only in skill.md request logs.
