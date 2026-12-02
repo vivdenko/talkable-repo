@@ -18,7 +18,7 @@ Final list: 30 companies
 | Shopify: not a fit by rubric (hardware/composting; weak repeat-purchase consumer fit) | 1 |
 | Shopify: not a fit by rubric (sports equipment; weaker vs supplements/skincare/apparel basics) | 1 |
 | Shopify: not a fit by rubric (sports equipment; weaker vs target categories) | 1 |
-| Shopify: not a fit by rubric (narrow apparel niche; cut to keep best 20) | 1 |
+| Shopify: swapped out in fix pass (no public founder; empty catalog; ambiguous Dose review match) | 1 |
 | Shopify: not a fit by rubric (party goods; weaker repeat-purchase) | 1 |
 | Shopify: not a fit by rubric (category unclear; cut to keep best 20) | 1 |
 | Shopify: not a fit by rubric (wine/spirits; weaker vs core repeat categories) | 1 |

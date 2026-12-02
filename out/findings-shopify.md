@@ -14,7 +14,7 @@ App: Talkable Platform, https://apps.shopify.com/talkable-platform
 | 16:03 | Approved the program in chat | <1 | none | approve_onboarding_setup |
 | 16:13 | Theme editor deep link from the assistant, app embed already switched on, clicked Save | ~1 of work (10 incl. our delay) | Deep link opens a new browser tab; a merchant must find Save | App embed confirmed by Shopify |
 | 16:14 | Assistant shows "Ready to launch" checklist | 0 | After launch the assistant can no longer change the offer, brand or sharing channels | Ready to launch |
-| pending | Owner confirms launch | | | Launched (Live) |
+| 16:18 | Owner confirms launch (launch card: Approve) | <1 | none: launch check passed, 4 campaigns + wallet pass live | Launched (Live) |
 
 ## What the program contains out of the box
 - 4 campaigns: landing page (/pages/share), floating widget, account dashboard (/pages/referral-dashboard), post-purchase (Thank you page), plus an Apple/Google Wallet pass.
